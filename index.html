@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Student Portal</div>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Students</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section class="cards">
+    <article class="card">
+        <h3>Easy Registration</h3>
+        <p>Register students quickly and efficiently with real-time validation.</p>
+        <button>Learn More</button>
+    </article>
+
+    <article class="card">
+        <h3>Data Management</h3>
+        <p>Securely store and manage student data using localStorage.</p>
+        <button>Learn More</button>
+    </article>
+
+    <article class="card">
+        <h3>Responsive Design</h3>
+        <p>Optimized for desktop, tablet and mobile devices.</p>
+        <button>Learn More</button>
+    </article>
+</section>
+
+
+<section class="form-section">
+    <h2>Student Registration</h2>
+    <form id="studentForm">
+        <input type="text" id="name" placeholder="Student Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <select id="course" required>
+            <option value="">Select Course</option>
+            <option>Computer Science</option>
+            <option>Mechanical</option>
+            <option>Electronics</option>
+        </select>
+        <input type="number" id="age" placeholder="Age" required>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<section class="table-section">
+    <h2>Student List</h2>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>S.No</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Course</th>
+                    <th>Age</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="studentTable"></tbody>
+        </table>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Student Portal</p>
+    <div class="social">
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
